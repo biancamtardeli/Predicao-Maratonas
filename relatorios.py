@@ -65,23 +65,26 @@ def gerar_graficos(
         fig3.savefig(pasta_saida / "grafico_3_features.png", dpi=300, bbox_inches="tight")
         plt.close(fig3)
 
-    # 4. Curva ROC
+    # 4. Curva ROC (média das probabilidades nas 10 repetições)
     fig4, ax4 = plt.subplots(figsize=(7, 5))
-    cv = StratifiedKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
+    n_repeats = 10
 
     for nome, modelo in modelos.items():
         pipe = ImbPipeline([
             ('oversampler', RandomOverSampler(random_state=SEED)),
             ('clf', modelo)
         ])
-        # Probabilidades fora da amostra (Validação Cruzada)
-        y_prob_modelo = cross_val_predict(
-            pipe, X, y, cv=cv, method='predict_proba'
-        )[:, 1]
+        probs_rodadas = []
+        for i in range(n_repeats):
+            cv_rodada = StratifiedKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED + i)
+            prob_i = cross_val_predict(pipe, X, y, cv=cv_rodada, method='predict_proba')[:, 1]
+            probs_rodadas.append(prob_i)
 
+        y_prob_modelo = np.mean(probs_rodadas, axis=0)
         fpr, tpr, _ = roc_curve(y, y_prob_modelo)
         auc_score = roc_auc_score(y, y_prob_modelo)
         ax4.plot(fpr, tpr, lw=2, label=f'{nome} (AUC={auc_score:.3f})')
+        
     ax4.plot([0, 1], [0, 1], "k--", linewidth=1)
     ax4.set_title("Curva ROC", fontweight="bold")
     ax4.set_xlabel("Taxa de Falso Positivo")

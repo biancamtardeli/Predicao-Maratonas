@@ -1,7 +1,7 @@
 import pandas as pd
 
 def calcular_historico(df):
-    df['evento_id'] = df.groupby(['Ano', 'Olimpíada']).ngroup()
+    df['evento_id'] = df.groupby(['Ano', 'Olimpíada'], sort=False).ngroup()
     historico_rows = []
 
     for idx, row in df.iterrows():

@@ -1,0 +1,666 @@
+Nome,Categoria,Sexo,Ano / período,Equipe,Classificação,Olimpíada,Ano,Periodo
+Estudante_053,Técnico,F,3.0,Equipe Fenix,1.0,OLIP,2011.0,3.0
+Estudante_065,Superior,M,4.0,Equipe Versão Beta,2.0,OLIP,2011.0,4.0
+Estudante_081,Superior,M,4.0,Equipe Versão Beta,2.0,OLIP,2011.0,4.0
+Estudante_083,Superior,M,4.0,Equipe Programming Via Osmose,1.0,OLIP,2011.0,4.0
+Estudante_098,Superior,M,4.0,Equipe Programming Via Osmose,1.0,OLIP,2011.0,4.0
+Estudante_129,Superior,F,4.0,Equipe Versão Beta,2.0,OLIP,2011.0,4.0
+Estudante_136,Técnico,M,3.0,Equipe Fenix,1.0,OLIP,2011.0,3.0
+Estudante_147,Técnico,M,3.0,Equipe Fenix,1.0,OLIP,2011.0,3.0
+Estudante_171,Superior,M,4.0,Equipe Programming Via Osmose,1.0,OLIP,2011.0,4.0
+Estudante_037,Técnico,F,3.0,Equipe Online,2.0,OLIP,2012.0,3.0
+Estudante_052,Superior,M,3.0,Equipe Encoders,3.0,OLIP,2012.0,3.0
+Estudante_059,Superior,M,7.0,Equipe Osmose,2.0,OLIP,2012.0,7.0
+Estudante_065,Superior,M,7.0,Equipe Encoders,1.0,OLIP,2012.0,7.0
+Estudante_098,Superior,M,7.0,Equipe Encoders,1.0,OLIP,2012.0,7.0
+Estudante_121,Superior,M,3.0,Equipe Encoders,3.0,OLIP,2012.0,3.0
+Estudante_129,Superior,F,7.0,Equipe Encoders,1.0,OLIP,2012.0,7.0
+Estudante_135,Técnico,M,3.0,Equipe Inicial,3.0,OLIP,2012.0,3.0
+Estudante_144,Superior,M,3.0,Equipe Encoders,3.0,OLIP,2012.0,3.0
+Estudante_145,Superior,M,7.0,Equipe Osmose,2.0,OLIP,2012.0,7.0
+Estudante_171,Superior,M,7.0,Equipe Osmose,2.0,OLIP,2012.0,7.0
+Estudante_179,Técnico,F,3.0,Equipe Inicial,3.0,OLIP,2012.0,3.0
+Estudante_182,Técnico,M,3.0,Equipe Online,2.0,OLIP,2012.0,3.0
+Estudante_007,Superior,F,,Equipe Encoders 05,2.0,OLIP,2013.0,
+Estudante_009,Técnico,M,,Equipe GameOver,2.0,OLIP,2013.0,
+Estudante_059,Superior,M,8.0,Equipe Osmose,3.0,OLIP,2013.0,8.0
+Estudante_065,Superior,M,8.0,Equipe Encoders 03,1.0,OLIP,2013.0,8.0
+Estudante_070,Superior,F,8.0,Equipe Osmose,3.0,OLIP,2013.0,8.0
+Estudante_098,Superior,M,8.0,Equipe Encoders 01,1.0,OLIP,2013.0,8.0
+Estudante_117,Técnico,M,,Equipe GameOver,2.0,OLIP,2013.0,
+Estudante_122,Técnico,M,3.0,Equipe Expert,1.0,OLIP,2013.0,3.0
+Estudante_129,Superior,F,8.0,Equipe Encoders 02,1.0,OLIP,2013.0,8.0
+Estudante_145,Superior,M,8.0,Equipe Osmose,3.0,OLIP,2013.0,8.0
+Estudante_150,Técnico,M,3.0,Equipe Expert,1.0,OLIP,2013.0,3.0
+Estudante_158,Superior,F,,Equipe Encoders 04,2.0,OLIP,2013.0,
+Estudante_160,Superior,F,,Equipe Encoders 03,2.0,OLIP,2013.0,
+Estudante_163,Técnico,M,,Equipe GameOver,2.0,OLIP,2013.0,
+Estudante_001,Superior,M,1.0,Encoders03,35.0,Mineira,2014.0,1.0
+Estudante_007,Superior,M,5.0,Encoders02,15.0,Mineira,2014.0,5.0
+Estudante_021,Superior,M,1.0,Encoders03,35.0,Mineira,2014.0,1.0
+Estudante_024,Superior,M,6.0,Encoders01,23.0,Mineira,2014.0,6.0
+Estudante_138,Superior,M,3.0,Encoders01,23.0,Mineira,2014.0,3.0
+Estudante_150,Superior,M,1.0,Encoders03,35.0,Mineira,2014.0,1.0
+Estudante_158,Superior,M,5.0,Encoders02,15.0,Mineira,2014.0,5.0
+Estudante_160,Superior,M,6.0,Encoders02,15.0,Mineira,2014.0,6.0
+Estudante_187,Superior,M,3.0,Encoders01,23.0,Mineira,2014.0,3.0
+Estudante_001,Superior,F,1.0,Equipe Bazinga,3.0,OLIP,2014.0,1.0
+Estudante_007,Superior,F,5.0,Equipe C + ou -,2.0,OLIP,2014.0,5.0
+Estudante_021,Superior,M,1.0,Equipe Bazinga,3.0,OLIP,2014.0,1.0
+Estudante_024,Superior,M,6.0,Equipe BitPlease,1.0,OLIP,2014.0,6.0
+Estudante_035,Técnico,F,,MuzProgramer,2.0,OLIP,2014.0,
+Estudante_040,Técnico,M,,MuzProgramer,2.0,OLIP,2014.0,
+Estudante_077,Técnico,F,,MuzProgramer,2.0,OLIP,2014.0,
+Estudante_085,Superior,M,5.0,Equipe C + ou -,2.0,OLIP,2014.0,5.0
+Estudante_104,Técnico,M,,VisualChampz,1.0,OLIP,2014.0,
+Estudante_112,Superior,M,5.0,Equipe C + ou -,2.0,OLIP,2014.0,5.0
+Estudante_128,Técnico,M,,VisualChampz,1.0,OLIP,2014.0,
+Estudante_138,Superior,M,3.0,Equipe BitPlease,1.0,OLIP,2014.0,3.0
+Estudante_140,Técnico,M,,VisualChampz,1.0,OLIP,2014.0,
+Estudante_150,Superior,M,1.0,Equipe Bazinga,3.0,OLIP,2014.0,1.0
+Estudante_187,Superior,M,3.0,Equipe BitPlease,1.0,OLIP,2014.0,3.0
+Estudante_001,Superior,F,3.0,Flecha no Joelho,11.0,Mineira,2015.0,3.0
+Estudante_021,Superior,M,3.0,Flecha no Joelho,11.0,Mineira,2015.0,3.0
+Estudante_048,Superior,M,3.0,Flecha no Joelho,11.0,Mineira,2015.0,3.0
+Estudante_082,Superior,M,3.0,Os Bandicoots,38.0,Mineira,2015.0,3.0
+Estudante_101,Superior,M,1.0,Strong Code,25.0,Mineira,2015.0,1.0
+Estudante_114,Superior,M,3.0,Os Bandicoots,38.0,Mineira,2015.0,3.0
+Estudante_138,Superior,M,5.0,Bixão da Goiaba,20.0,Mineira,2015.0,5.0
+Estudante_150,Superior,M,3.0,Os Bandicoots,38.0,Mineira,2015.0,3.0
+Estudante_174,Superior,M,5.0,Bixão da Goiaba,20.0,Mineira,2015.0,5.0
+Estudante_176,Superior,M,1.0,Strong Code,25.0,Mineira,2015.0,1.0
+Estudante_187,Superior,M,5.0,Bixão da Goiaba,20.0,Mineira,2015.0,5.0
+Estudante_188,Superior,M,1.0,Strong Code,25.0,Mineira,2015.0,1.0
+Estudante_001,Superior,F,3.0,Flecha no Joelho!,1.0,OLIP,2015.0,3.0
+Estudante_007,Superior,F,7.0,Equipe C + ou -,3.0,OLIP,2015.0,7.0
+Estudante_021,Superior,M,3.0,Flecha no Joelho!,1.0,OLIP,2015.0,3.0
+Estudante_032,Técnico,M,,The Sigma’s Code,2.0,OLIP,2015.0,
+Estudante_113,Técnico,M,,The Sigma’s Code,2.0,OLIP,2015.0,
+Estudante_114,Superior,M,3.0,Equipe C + ou -,3.0,OLIP,2015.0,3.0
+Estudante_138,Superior,M,5.0,Bixão da Goiaba,2.0,OLIP,2015.0,5.0
+Estudante_150,Superior,M,3.0,Equipe C + ou -,3.0,OLIP,2015.0,3.0
+Estudante_156,Técnico,M,,The Sigma’s Code,2.0,OLIP,2015.0,
+Estudante_174,Superior,M,5.0,Bixão da Goiaba,2.0,OLIP,2015.0,5.0
+Estudante_187,Superior,M,5.0,Bixão da Goiaba,2.0,OLIP,2015.0,5.0
+Estudante_001,Superior,F,,,71.0,Algar,2015.0,
+Estudante_021,Superior,M,3.0,,6.0,Algar,2015.0,3.0
+Estudante_082,Superior,M,,,114.0,Algar,2015.0,
+Estudante_138,Superior,M,,,24.0,Algar,2015.0,
+Estudante_174,Superior,M,,,54.0,Algar,2015.0,
+Estudante_183,Superior,M,,,46.0,Algar,2015.0,
+Estudante_001,Superior,F,5.0,Flecha no Joelho,14.0,Mineira,2016.0,5.0
+Estudante_021,Superior,M,5.0,Flecha no Joelho,14.0,Mineira,2016.0,5.0
+Estudante_044,Superior,M,3.0,The Power of Rada,40.0,Mineira,2016.0,3.0
+Estudante_058,Superior,M,1.0,DIG,36.0,Mineira,2016.0,1.0
+Estudante_079,Superior,M,1.0,DIG,36.0,Mineira,2016.0,1.0
+Estudante_093,Superior,M,1.0,DIG,36.0,Mineira,2016.0,1.0
+Estudante_101,Superior,M,3.0,The Power of Rada,40.0,Mineira,2016.0,3.0
+Estudante_138,Superior,M,7.0,Bixão da Goiaba,30.0,Mineira,2016.0,7.0
+Estudante_172,Superior,M,5.0,The Power of Rada,40.0,Mineira,2016.0,5.0
+Estudante_174,Superior,M,7.0,Bixão da Goiaba,30.0,Mineira,2016.0,7.0
+Estudante_176,Superior,M,3.0,Flecha no Joelho,14.0,Mineira,2016.0,3.0
+Estudante_187,Superior,M,7.0,Bixão da Goiaba,30.0,Mineira,2016.0,7.0
+Estudante_001,Superior,F,5.0,Flecha no Joelho,1.0,OLIP,2016.0,5.0
+Estudante_010,Superior,M,3.0,Biiiirl,2.0,OLIP,2016.0,3.0
+Estudante_012,Técnico,M,,Ping Pong,2.0,OLIP,2016.0,
+Estudante_021,Superior,M,5.0,Flecha no Joelho,1.0,OLIP,2016.0,5.0
+Estudante_022,Técnico,M,,Programmers,3.0,OLIP,2016.0,
+Estudante_031,Superior,M,3.0,Biiiirl,2.0,OLIP,2016.0,3.0
+Estudante_032,Técnico,M,,Os MLK Dengoso,1.0,OLIP,2016.0,
+Estudante_055,Superior,M,1.0,Garotos de Programa,3.0,OLIP,2016.0,1.0
+Estudante_069,Técnico,M,,Ping Pong,2.0,OLIP,2016.0,
+Estudante_071,Técnico,F,,Programmers,3.0,OLIP,2016.0,
+Estudante_088,Técnico,M,,Os MLK Dengoso,1.0,OLIP,2016.0,
+Estudante_089,Técnico,F,,Programmers,3.0,OLIP,2016.0,
+Estudante_102,Técnico,M,,Ping Pong,2.0,OLIP,2016.0,
+Estudante_107,Superior,M,1.0,Garotos de Programa,3.0,OLIP,2016.0,1.0
+Estudante_143,Superior,M,3.0,Biiiirl,2.0,OLIP,2016.0,3.0
+Estudante_156,Técnico,M,,Os MLK Dengoso,1.0,OLIP,2016.0,
+Estudante_176,Superior,M,3.0,Flecha no Joelho,1.0,OLIP,2016.0,3.0
+Estudante_192,Superior,M,5.0,Garotos de Programa,3.0,OLIP,2016.0,5.0
+Estudante_001,Superior,F,6.0,Flecha no Joelho,1.0,Escola de Inverno,2016.0,6.0
+Estudante_021,Superior,M,6.0,Flecha no Joelho,1.0,Escola de Inverno,2016.0,6.0
+Estudante_176,Superior,M,4.0,Flecha no Joelho,1.0,Escola de Inverno,2016.0,4.0
+Estudante_001,Superior,F,5.0,,14.0,Algar,2016.0,5.0
+Estudante_021,Superior,M,5.0,,12.0,Algar,2016.0,5.0
+Estudante_033,Superior,M,,,31.0,Algar,2016.0,
+Estudante_101,Superior,M,,,42.0,Algar,2016.0,
+Estudante_172,Superior,M,,,62.0,Algar,2016.0,
+Estudante_176,Superior,M,3.0,,19.0,Algar,2016.0,3.0
+Estudante_183,Superior,M,,,45.0,Algar,2016.0,
+Estudante_001,Superior,F,6.0,Flecha no Joelho,44.0,Nacional,2016.0,6.0
+Estudante_021,Superior,M,6.0,Flecha no Joelho,44.0,Nacional,2016.0,6.0
+Estudante_176,Superior,M,4.0,Flecha no Joelho,44.0,Nacional,2016.0,4.0
+Estudante_001,Superior,F,7.0,Flecha no Joelho,7.0,Mineira,2017.0,7.0
+Estudante_021,Superior,M,7.0,Flecha no Joelho,7.0,Mineira,2017.0,7.0
+Estudante_033,Superior,M,1.0,Bixão da Goiaba Z,44.0,Mineira,2017.0,1.0
+Estudante_044,Superior,M,5.0,Byte na Nyte,32.0,Mineira,2017.0,5.0
+Estudante_055,Superior,M,3.0,DID,42.0,Mineira,2017.0,3.0
+Estudante_058,Superior,M,3.0,DID,42.0,Mineira,2017.0,3.0
+Estudante_093,Superior,M,3.0,DID,42.0,Mineira,2017.0,3.0
+Estudante_099,Superior,M,5.0,Byte na Nyte,32.0,Mineira,2017.0,5.0
+Estudante_101,Superior,M,5.0,Byte na Nyte,32.0,Mineira,2017.0,5.0
+Estudante_109,Superior,M,5.0,The dark side of the code,43.0,Mineira,2017.0,5.0
+Estudante_143,Superior,M,5.0,The dark side of the code,43.0,Mineira,2017.0,5.0
+Estudante_156,Superior,M,1.0,Bixão da Goiaba Z,44.0,Mineira,2017.0,1.0
+Estudante_176,Superior,M,5.0,Flecha no Joelho,7.0,Mineira,2017.0,5.0
+Estudante_177,Superior,M,1.0,Bixão da Goiaba Z,44.0,Mineira,2017.0,1.0
+Estudante_190,Superior,F,5.0,The dark side of the code,43.0,Mineira,2017.0,5.0
+Estudante_001,Superior,F,7.0,Flecha no Joelho,1.0,OLIP,2017.0,7.0
+Estudante_012,Técnico,M,,Texugo Lenhador,2.0,OLIP,2017.0,
+Estudante_021,Superior,M,7.0,Flecha no Joelho,1.0,OLIP,2017.0,7.0
+Estudante_055,Superior,M,3.0,DID,3.0,OLIP,2017.0,3.0
+Estudante_058,Superior,M,3.0,DID,3.0,OLIP,2017.0,3.0
+Estudante_061,Técnico,M,,A_FENIX,1.0,OLIP,2017.0,
+Estudante_069,Técnico,M,,Texugo Lenhador,2.0,OLIP,2017.0,
+Estudante_088,Técnico,M,,War Team,3.0,OLIP,2017.0,
+Estudante_093,Superior,M,3.0,DID,3.0,OLIP,2017.0,3.0
+Estudante_094,Técnico,F,,War Team,3.0,OLIP,2017.0,
+Estudante_102,Técnico,M,,Texugo Lenhador,2.0,OLIP,2017.0,
+Estudante_108,Técnico,M,,A_FENIX,1.0,OLIP,2017.0,
+Estudante_114,Superior,M,7.0,Drone,2.0,OLIP,2017.0,7.0
+Estudante_150,Superior,M,7.0,Drone,2.0,OLIP,2017.0,7.0
+Estudante_176,Superior,M,5.0,Flecha no Joelho,1.0,OLIP,2017.0,5.0
+Estudante_186,Técnico,M,,War Team,3.0,OLIP,2017.0,
+Estudante_195,Técnico,M,,A_FENIX,1.0,OLIP,2017.0,
+Estudante_001,Superior,F,,,18.0,Algar,2017.0,
+Estudante_021,Superior,M,,,14.0,Algar,2017.0,
+Estudante_033,Superior,M,,,50.0,Algar,2017.0,
+Estudante_044,Superior,M,,,62.0,Algar,2017.0,
+Estudante_093,Superior,M,,,38.0,Algar,2017.0,
+Estudante_099,Superior,M,,,44.0,Algar,2017.0,
+Estudante_101,Superior,M,,,36.0,Algar,2017.0,
+Estudante_108,Superior,M,,,75.0,Algar,2017.0,
+Estudante_109,Superior,M,,,35.0,Algar,2017.0,
+Estudante_150,Superior,M,,,53.0,Algar,2017.0,
+Estudante_156,Superior,M,,,45.0,Algar,2017.0,
+Estudante_176,Superior,M,,,17.0,Algar,2017.0,
+Estudante_001,Superior,F,7.0,Ainda Não Decidimos o Nome,3.0,OLIP,2018.0,7.0
+Estudante_005,Superior,M,6.0,M-SHAKE,999.0,OLIP,2018.0,6.0
+Estudante_006,Superior,M,2.0,No Coffee No Code,999.0,OLIP,2018.0,2.0
+Estudante_010,Superior,M,7.0,Ainda Não Decidimos o Nome,3.0,OLIP,2018.0,7.0
+Estudante_012,Superior,M,2.0,Platéia,999.0,OLIP,2018.0,2.0
+Estudante_013,Superior,M,2.0,No Coffee No Code,999.0,OLIP,2018.0,2.0
+Estudante_028,Superior,F,6.0,Baguncinha na Califórnia,999.0,OLIP,2018.0,6.0
+Estudante_034,Superior,F,2.0,Modus Ponens Malditos,999.0,OLIP,2018.0,2.0
+Estudante_038,Superior,M,2.0,Potra Mansa,999.0,OLIP,2018.0,2.0
+Estudante_044,Superior,M,7.0,2 João e o outro não,2.0,OLIP,2018.0,7.0
+Estudante_049,Superior,M,4.0,"Run Time, Run!",999.0,OLIP,2018.0,4.0
+Estudante_050,Superior,F,4.0,The dark side of the code,999.0,OLIP,2018.0,4.0
+Estudante_055,Superior,M,6.0,Baguncinha na Califórnia,999.0,OLIP,2018.0,6.0
+Estudante_056,Superior,M,2.0,Platéia,999.0,OLIP,2018.0,2.0
+Estudante_058,Superior,M,6.0,M-SHAKE,999.0,OLIP,2018.0,6.0
+Estudante_061,Técnico,M,,return fenix,1.0,OLIP,2018.0,
+Estudante_064,Superior,M,6.0,Python no tucupi,999.0,OLIP,2018.0,6.0
+Estudante_079,Superior,M,6.0,Modus Ponens Malditos,999.0,OLIP,2018.0,6.0
+Estudante_090,Superior,M,6.0,M-SHAKE,999.0,OLIP,2018.0,6.0
+Estudante_093,Superior,M,6.0,Python no tucupi,999.0,OLIP,2018.0,6.0
+Estudante_099,Superior,M,7.0,2 João e o outro não,2.0,OLIP,2018.0,7.0
+Estudante_101,Superior,M,7.0,2 João e o outro não,2.0,OLIP,2018.0,7.0
+Estudante_103,Técnico,M,,if(coffee)break,2.0,OLIP,2018.0,
+Estudante_108,Técnico,M,,return fenix,1.0,OLIP,2018.0,
+Estudante_109,Superior,M,8.0,The dark side of the code,999.0,OLIP,2018.0,8.0
+Estudante_111,Superior,M,4.0,"Run Time, Run!",999.0,OLIP,2018.0,4.0
+Estudante_123,Superior,M,2.0,Potra Mansa,999.0,OLIP,2018.0,2.0
+Estudante_124,Superior,M,4.0,"Run Time, Run!",999.0,OLIP,2018.0,4.0
+Estudante_130,Superior,M,4.0,Modus Ponens Malditos,999.0,OLIP,2018.0,4.0
+Estudante_135,Superior,M,2.0,No Coffee No Code,999.0,OLIP,2018.0,2.0
+Estudante_150,Superior,M,8.0,Jesus is Output: the return,999.0,OLIP,2018.0,8.0
+Estudante_152,Superior,M,6.0,Python no tucupi,999.0,OLIP,2018.0,6.0
+Estudante_156,Superior,M,4.0,Jesus is Output: the return,999.0,OLIP,2018.0,4.0
+Estudante_165,Técnico,F,,if(coffee)break,2.0,OLIP,2018.0,
+Estudante_169,Superior,M,2.0,Platéia,999.0,OLIP,2018.0,2.0
+Estudante_176,Superior,M,7.0,Ainda Não Decidimos o Nome,3.0,OLIP,2018.0,7.0
+Estudante_177,Superior,M,4.0,Jesus is Output: the return,999.0,OLIP,2018.0,4.0
+Estudante_180,Técnico,M,,if(coffee)break,2.0,OLIP,2018.0,
+Estudante_184,Superior,F,4.0,Baguncinha na Califórnia,999.0,OLIP,2018.0,4.0
+Estudante_190,Superior,F,8.0,The dark side of the code,999.0,OLIP,2018.0,8.0
+Estudante_193,Superior,M,6.0,Potra Mansa,999.0,OLIP,2018.0,6.0
+Estudante_195,Técnico,M,,return fenix,1.0,OLIP,2018.0,
+Estudante_001,Superior,F,8.0,Ainda Não Decidimos O Nome,6.0,Regional,2018.0,8.0
+Estudante_005,Superior,M,6.0,M-SHAKE,16.0,Regional,2018.0,6.0
+Estudante_006,Superior,M,2.0,No Coffee No Code,31.0,Regional,2018.0,2.0
+Estudante_010,Superior,M,8.0,Ainda Não Decidimos O Nome,6.0,Regional,2018.0,8.0
+Estudante_012,Superior,M,2.0,Platéia,19.0,Regional,2018.0,2.0
+Estudante_013,Superior,M,2.0,No Coffee No Code,31.0,Regional,2018.0,2.0
+Estudante_028,Superior,F,6.0,Baguncinha na Califórnia,26.0,Regional,2018.0,6.0
+Estudante_034,Superior,F,2.0,Modus Ponens Malditos,29.0,Regional,2018.0,2.0
+Estudante_038,Superior,M,2.0,Potra Mansa,32.0,Regional,2018.0,2.0
+Estudante_044,Superior,M,6.0,2 João e o outro não,10.0,Regional,2018.0,6.0
+Estudante_049,Superior,M,4.0,"Run Time, Run!",28.0,Regional,2018.0,4.0
+Estudante_050,Superior,F,4.0,The dark side of the code,18.0,Regional,2018.0,4.0
+Estudante_055,Superior,M,6.0,Baguncinha na Califórnia,26.0,Regional,2018.0,6.0
+Estudante_056,Superior,M,2.0,Platéia,19.0,Regional,2018.0,2.0
+Estudante_058,Superior,M,6.0,M-SHAKE,16.0,Regional,2018.0,6.0
+Estudante_064,Superior,M,6.0,Python no tucupi,8.0,Regional,2018.0,6.0
+Estudante_079,Superior,M,6.0,Modus Ponens Malditos,29.0,Regional,2018.0,6.0
+Estudante_090,Superior,M,6.0,M-SHAKE,16.0,Regional,2018.0,6.0
+Estudante_093,Superior,M,6.0,Python no tucupi,8.0,Regional,2018.0,6.0
+Estudante_099,Superior,M,6.0,2 João e o outro não,10.0,Regional,2018.0,6.0
+Estudante_101,Superior,M,6.0,2 João e o outro não,10.0,Regional,2018.0,6.0
+Estudante_109,Superior,M,8.0,The dark side of the code,18.0,Regional,2018.0,8.0
+Estudante_111,Superior,M,4.0,"Run Time, Run!",28.0,Regional,2018.0,4.0
+Estudante_123,Superior,M,2.0,Potra Mansa,32.0,Regional,2018.0,2.0
+Estudante_124,Superior,M,4.0,"Run Time, Run!",28.0,Regional,2018.0,4.0
+Estudante_130,Superior,M,4.0,Modus Ponens Malditos,29.0,Regional,2018.0,4.0
+Estudante_135,Superior,M,2.0,No Coffee No Code,31.0,Regional,2018.0,2.0
+Estudante_150,Superior,M,8.0,Jesus is Output: the return,17.0,Regional,2018.0,8.0
+Estudante_152,Superior,M,6.0,Python no tucupi,8.0,Regional,2018.0,6.0
+Estudante_156,Superior,M,4.0,Jesus is Output: the return,17.0,Regional,2018.0,4.0
+Estudante_169,Superior,M,2.0,Platéia,19.0,Regional,2018.0,2.0
+Estudante_176,Superior,M,8.0,Ainda Não Decidimos O Nome,6.0,Regional,2018.0,8.0
+Estudante_177,Superior,M,4.0,Jesus is Output: the return,17.0,Regional,2018.0,4.0
+Estudante_184,Superior,F,4.0,Baguncinha na Califórnia,26.0,Regional,2018.0,4.0
+Estudante_190,Superior,F,8.0,The dark side of the code,18.0,Regional,2018.0,8.0
+Estudante_193,Superior,M,6.0,Potra Mansa,32.0,Regional,2018.0,6.0
+Estudante_001,Superior,F,,,12.0,Algar,2018.0,
+Estudante_010,Superior,M,,,18.0,Algar,2018.0,
+Estudante_044,Superior,M,,,36.0,Algar,2018.0,
+Estudante_096,Superior,M,,,28.0,Algar,2018.0,
+Estudante_108,Superior,M,,,21.0,Algar,2018.0,
+Estudante_124,Superior,M,,,33.0,Algar,2018.0,
+Estudante_130,Superior,M,,,25.0,Algar,2018.0,
+Estudante_156,Superior,M,,,37.0,Algar,2018.0,
+Estudante_176,Superior,M,,,4.0,Algar,2018.0,
+Estudante_177,Superior,M,,,40.0,Algar,2018.0,
+Estudante_180,Superior,M,,,35.0,Algar,2018.0,
+Estudante_195,Superior,M,,,30.0,Algar,2018.0,
+Estudante_006,Superior,M,4.0,No Coffee No Code,999.0,OLIP,2019.0,4.0
+Estudante_012,Superior,M,3.0,Flecha na Canela,1.0,OLIP,2019.0,3.0
+Estudante_013,Superior,M,4.0,No Coffee No Code,999.0,OLIP,2019.0,4.0
+Estudante_017,Superior,M,2.0,Maika'i,999.0,OLIP,2019.0,2.0
+Estudante_054,Técnico,M,,Never One,3.0,OLIP,2019.0,
+Estudante_058,Superior,M,7.0,Flecha na Canela,1.0,OLIP,2019.0,7.0
+Estudante_060,Técnico,M,,Never One,3.0,OLIP,2019.0,
+Estudante_087,Técnico,M,,PneumoultramicroscopicossilicovulcanoCodemons,2.0,OLIP,2019.0,
+Estudante_091,Técnico,F,,OLIPYTHONISTAS,1.0,OLIP,2019.0,
+Estudante_096,Técnico,M,,OLIPYTHONISTAS,1.0,OLIP,2019.0,
+Estudante_103,Superior,M,2.0,Maika'i,999.0,OLIP,2019.0,2.0
+Estudante_130,Superior,M,5.0,Os Scriptonitas,2.0,OLIP,2019.0,5.0
+Estudante_135,Superior,M,4.0,No Coffee No Code,999.0,OLIP,2019.0,4.0
+Estudante_139,Técnico,M,,PneumoultramicroscopicossilicovulcanoCodemons,2.0,OLIP,2019.0,
+Estudante_142,Técnico,M,,Never One,3.0,OLIP,2019.0,
+Estudante_156,Superior,M,5.0,Os Scriptonitas,2.0,OLIP,2019.0,5.0
+Estudante_164,Superior,F,2.0,Maika'i,999.0,OLIP,2019.0,2.0
+Estudante_177,Superior,M,5.0,Os Scriptonitas,2.0,OLIP,2019.0,5.0
+Estudante_189,Técnico,M,,PneumoultramicroscopicossilicovulcanoCodemons,2.0,OLIP,2019.0,
+Estudante_191,Técnico,M,,OLIPYTHONISTAS,1.0,OLIP,2019.0,
+Estudante_195,Superior,M,1.0,Flecha na Canela,1.0,OLIP,2019.0,1.0
+Estudante_006,Superior,M,4.0,No Coffee No Code,9.0,Regional,2019.0,4.0
+Estudante_012,Superior,M,4.0,Flecha na Canela,5.0,Regional,2019.0,4.0
+Estudante_013,Superior,M,4.0,No Coffee No Code,9.0,Regional,2019.0,4.0
+Estudante_017,Superior,M,2.0,Maika'i,8.0,Regional,2019.0,2.0
+Estudante_058,Superior,M,8.0,Flecha na Canela,5.0,Regional,2019.0,8.0
+Estudante_103,Superior,M,2.0,Maika'i,8.0,Regional,2019.0,2.0
+Estudante_135,Superior,M,4.0,No Coffee No Code,9.0,Regional,2019.0,4.0
+Estudante_164,Superior,F,2.0,Maika'i,8.0,Regional,2019.0,2.0
+Estudante_195,Superior,M,2.0,Flecha na Canela,5.0,Regional,2019.0,2.0
+Estudante_006,Superior,M,,,71.0,Algar,2019.0,
+Estudante_012,Superior,M,,,14.0,Algar,2019.0,
+Estudante_022,Superior,M,,,68.0,Algar,2019.0,
+Estudante_025,Superior,M,,,70.0,Algar,2019.0,
+Estudante_056,Superior,M,,,52.0,Algar,2019.0,
+Estudante_058,Superior,M,,,24.0,Algar,2019.0,
+Estudante_061,Superior,M,,,60.0,Algar,2019.0,
+Estudante_067,Superior,M,,,95.0,Algar,2019.0,
+Estudante_076,Superior,M,,,54.0,Algar,2019.0,
+Estudante_087,Superior,M,,,45.0,Algar,2019.0,
+Estudante_096,Superior,M,,,36.0,Algar,2019.0,
+Estudante_108,Superior,M,,,58.0,Algar,2019.0,
+Estudante_111,Superior,M,,,40.0,Algar,2019.0,
+Estudante_123,Superior,M,,,82.0,Algar,2019.0,
+Estudante_124,Superior,M,,,37.0,Algar,2019.0,
+Estudante_130,Superior,M,,,41.0,Algar,2019.0,
+Estudante_134,Superior,M,,,86.0,Algar,2019.0,
+Estudante_135,Superior,M,,,50.0,Algar,2019.0,
+Estudante_156,Superior,M,,,33.0,Algar,2019.0,
+Estudante_157,Superior,F,,,61.0,Algar,2019.0,
+Estudante_162,Superior,M,,,98.0,Algar,2019.0,
+Estudante_169,Superior,M,,,81.0,Algar,2019.0,
+Estudante_173,Superior,M,,,34.0,Algar,2019.0,
+Estudante_175,Superior,F,,,106.0,Algar,2019.0,
+Estudante_177,Superior,M,,,47.0,Algar,2019.0,
+Estudante_184,Superior,F,,,84.0,Algar,2019.0,
+Estudante_195,Superior,M,,,20.0,Algar,2019.0,
+Estudante_195,Superior,M,1.0,,2.0,OBI,2019.0,1.0
+Estudante_012,Superior,M,5.0,Amigos da Aracele,1.0,OLIP,2020.0,5.0
+Estudante_015,Técnico,M,,Ricardo Martins,1.0,OLIP,2020.0,
+Estudante_017,Superior,M,3.0,Três Espiãs Demais,2.0,OLIP,2020.0,3.0
+Estudante_020,Técnico,M,,Ricardo Martins,1.0,OLIP,2020.0,
+Estudante_022,Superior,M,5.0,Vo vê o nome e te aviso 2.0,3.0,OLIP,2020.0,5.0
+Estudante_023,Técnico,M,,Coding Knights,2.0,OLIP,2020.0,
+Estudante_045,Técnico,M,,Coding Knights,2.0,OLIP,2020.0,
+Estudante_046,Técnico,M,,Parabellum,3.0,OLIP,2020.0,
+Estudante_051,Técnico,M,,Coding Knights,2.0,OLIP,2020.0,
+Estudante_056,Superior,M,5.0,Vo vê o nome e te aviso 2.0,3.0,OLIP,2020.0,5.0
+Estudante_103,Superior,M,3.0,Três Espiãs Demais,2.0,OLIP,2020.0,3.0
+Estudante_141,Técnico,M,,Parabellum,3.0,OLIP,2020.0,
+Estudante_156,Superior,M,7.0,Amigos da Aracele,1.0,OLIP,2020.0,7.0
+Estudante_161,Técnico,M,,Parabellum,3.0,OLIP,2020.0,
+Estudante_164,Superior,F,3.0,Três Espiãs Demais,2.0,OLIP,2020.0,3.0
+Estudante_166,Técnico,M,,Ricardo Martins,1.0,OLIP,2020.0,
+Estudante_169,Superior,M,5.0,Vo vê o nome e te aviso 2.0,3.0,OLIP,2020.0,5.0
+Estudante_195,Superior,M,3.0,Amigos da Aracele,1.0,OLIP,2020.0,3.0
+Estudante_012,Superior,M,6.0,Amigos da Aracele,9.0,Regional,2020.0,6.0
+Estudante_156,Superior,M,8.0,Amigos da Aracele,9.0,Regional,2020.0,8.0
+Estudante_195,Superior,M,4.0,Amigos da Aracele,9.0,Regional,2020.0,4.0
+Estudante_012,Superior,M,,Amigos da Aracele,46.0,Nacional,2020.0,
+Estudante_156,Superior,M,,Amigos da Aracele,46.0,Nacional,2020.0,
+Estudante_195,Superior,M,,Amigos da Aracele,46.0,Nacional,2020.0,
+Estudante_004,Técnico,M,,www.com,1.0,OLIP,2021.0,
+Estudante_012,Superior,M,7.0,Unidos da Aracele,1.0,OLIP,2021.0,7.0
+Estudante_015,Técnico,M,,www.com,1.0,OLIP,2021.0,
+Estudante_020,Técnico,M,,www.com,1.0,OLIP,2021.0,
+Estudante_043,Superior,F,3.0,Unidos da Aracele,1.0,OLIP,2021.0,3.0
+Estudante_195,Superior,M,5.0,Unidos da Aracele,1.0,OLIP,2021.0,5.0
+Estudante_004,Técnico,M,2.0,www.com,9.0,InterIF,2021.0,2.0
+Estudante_012,Superior,M,8.0,Amigos da Aracele,3.0,InterIF,2021.0,8.0
+Estudante_015,Técnico,M,2.0,www.com,9.0,InterIF,2021.0,2.0
+Estudante_020,Técnico,M,,www.com,9.0,InterIF,2021.0,
+Estudante_043,Superior,F,6.0,Amigos da Aracele,3.0,InterIF,2021.0,6.0
+Estudante_195,Superior,M,6.0,Amigos da Aracele,3.0,InterIF,2021.0,6.0
+Estudante_001,Superior,F,,A Flecha da Aracele,8.0,Mineira,2022.0,
+Estudante_004,Técnico,M,,Receba!,31.0,Mineira,2022.0,
+Estudante_012,Superior,M,,A Flecha da Aracele,8.0,Mineira,2022.0,
+Estudante_015,Técnico,M,,Receba!,31.0,Mineira,2022.0,
+Estudante_023,Superior,M,,Agnaldo em Timóteo,41.0,Mineira,2022.0,
+Estudante_030,Técnico,F,,Receba!,31.0,Mineira,2022.0,
+Estudante_039,Superior,M,,Py tá on!,38.0,Mineira,2022.0,
+Estudante_061,Superior,M,,"Freeza, por que você compilou no Kotlin?",21.0,Mineira,2022.0,
+Estudante_072,Superior,M,,Agnaldo em Timóteo,41.0,Mineira,2022.0,
+Estudante_074,Superior,M,,Py tá on!,38.0,Mineira,2022.0,
+Estudante_084,Superior,M,,Py tá on!,38.0,Mineira,2022.0,
+Estudante_102,Superior,M,,Agnaldo em Timóteo,41.0,Mineira,2022.0,
+Estudante_120,Superior,M,,"Freeza, por que você compilou no Kotlin?",21.0,Mineira,2022.0,
+Estudante_166,Superior,M,,"Freeza, por que você compilou no Kotlin?",21.0,Mineira,2022.0,
+Estudante_195,Superior,M,,A Flecha da Aracele,8.0,Mineira,2022.0,
+Estudante_004,Técnico,M,,C tá loco,2.0,OLIP,2022.0,
+Estudante_015,Técnico,M,,C tá loco,2.0,OLIP,2022.0,
+Estudante_018,Superior,M,2.0,The Programmingstones,999.0,OLIP,2022.0,2.0
+Estudante_023,Superior,M,2.0,The Programmingstones,999.0,OLIP,2022.0,2.0
+Estudante_030,Técnico,F,,C++ só para baixinhos,3.0,OLIP,2022.0,
+Estudante_047,Superior,F,4.0,The Programmingstones,999.0,OLIP,2022.0,4.0
+Estudante_061,Superior,M,7.0,Pylantras,3.0,OLIP,2022.0,7.0
+Estudante_076,Superior,M,7.0,Pylantras,3.0,OLIP,2022.0,7.0
+Estudante_086,Técnico,M,,C++ só para baixinhos,3.0,OLIP,2022.0,
+Estudante_103,Superior,M,7.0,Amigos do Joaopin,2.0,OLIP,2022.0,7.0
+Estudante_105,Técnico,M,,C tá loco,2.0,OLIP,2022.0,
+Estudante_148,Técnico,M,,C++ só para baixinhos,3.0,OLIP,2022.0,
+Estudante_154,Superior,M,7.0,Amigos do Joaopin,2.0,OLIP,2022.0,7.0
+Estudante_195,Superior,M,7.0,"Fugere Urbem, Locus Amoenus ¯\_(ツ)_/¯",1.0,OLIP,2022.0,7.0
+Estudante_017,Superior,M,8.0,Amigos do Joãopin,9.0,Regional,2022.0,8.0
+Estudante_018,Superior,M,2.0,The Programmingstones,10.0,Regional,2022.0,2.0
+Estudante_023,Superior,M,2.0,The Programmingstones,10.0,Regional,2022.0,2.0
+Estudante_047,Superior,F,4.0,The Programmingstones,10.0,Regional,2022.0,4.0
+Estudante_061,Superior,M,8.0,"Fugere Urbem, Locus Amoenus ¯\_(:-))_/¯",3.0,Regional,2022.0,8.0
+Estudante_076,Superior,M,8.0,"Fugere Urbem, Locus Amoenus ¯\_(:-))_/¯",3.0,Regional,2022.0,8.0
+Estudante_103,Superior,M,8.0,Amigos do Joãopin,9.0,Regional,2022.0,8.0
+Estudante_154,Superior,M,8.0,Amigos do Joãopin,9.0,Regional,2022.0,8.0
+Estudante_195,Superior,M,8.0,"Fugere Urbem, Locus Amoenus ¯\_(:-))_/¯",3.0,Regional,2022.0,8.0
+Estudante_001,Superior,F,,,19.0,Algar,2022.0,
+Estudante_004,Técnico,M,,,7.0,Algar,2022.0,
+Estudante_012,Superior,M,,,29.0,Algar,2022.0,
+Estudante_015,Técnico,M,,,2.0,Algar,2022.0,
+Estudante_020,Superior,M,,,39.0,Algar,2022.0,
+Estudante_023,Superior,M,,,62.0,Algar,2022.0,
+Estudante_030,Técnico,F,,,15.0,Algar,2022.0,
+Estudante_061,Superior,M,,,37.0,Algar,2022.0,
+Estudante_074,Superior,M,,,48.0,Algar,2022.0,
+Estudante_076,Superior,M,,,25.0,Algar,2022.0,
+Estudante_084,Superior,M,,,57.0,Algar,2022.0,
+Estudante_092,Superior,M,,,20.0,Algar,2022.0,
+Estudante_100,Superior,M,,,53.0,Algar,2022.0,
+Estudante_102,Superior,M,,,43.0,Algar,2022.0,
+Estudante_105,Técnico,M,,,8.0,Algar,2022.0,
+Estudante_106,Superior,M,,,17.0,Algar,2022.0,
+Estudante_120,Superior,F,,,50.0,Algar,2022.0,
+Estudante_146,Superior,F,,,77.0,Algar,2022.0,
+Estudante_154,Superior,M,,,26.0,Algar,2022.0,
+Estudante_159,Superior,M,,,56.0,Algar,2022.0,
+Estudante_166,Superior,M,,,52.0,Algar,2022.0,
+Estudante_169,Superior,M,,,64.0,Algar,2022.0,
+Estudante_195,Superior,M,,,8.0,Algar,2022.0,
+Estudante_016,Superior,F,,ELA bora!,50.0,Mineira,2023.0,
+Estudante_018,Superior,M,,Amigos do Gaguinho,14.0,Mineira,2023.0,
+Estudante_019,Superior,M,,Dinho em Ouro Branco,37.0,Mineira,2023.0,
+Estudante_023,Superior,M,,2 Paulo e o outro nao,29.0,Mineira,2023.0,
+Estudante_030,Técnico,F,,ELA bora!,50.0,Mineira,2023.0,
+Estudante_061,Superior,M,,Amigos do Gaguinho,14.0,Mineira,2023.0,
+Estudante_063,Técnico,F,,ELA bora!,50.0,Mineira,2023.0,
+Estudante_075,Superior,M,,Dinho em Ouro Branco,37.0,Mineira,2023.0,
+Estudante_095,Superior,M,,Dinho em Ouro Branco,37.0,Mineira,2023.0,
+Estudante_102,Superior,M,,2 Paulo e o outro nao,29.0,Mineira,2023.0,
+Estudante_166,Superior,M,,2 Paulo e o outro nao,29.0,Mineira,2023.0,
+Estudante_195,Superior,M,,Amigos do Gaguinho,14.0,Mineira,2023.0,
+Estudante_008,Superior,M,2.0,Depois de 3 WA pede Música?,999.0,OLIP,2023.0,2.0
+Estudante_017,Superior,M,,"Murilo, Amigos do",2.0,OLIP,2023.0,
+Estudante_019,Superior,M,2.0,Depois de 3 WA pede Música?,999.0,OLIP,2023.0,2.0
+Estudante_030,Técnico,F,,Coffee Overflow,2.0,OLIP,2023.0,
+Estudante_066,Superior,M,,C + ou -,999.0,OLIP,2023.0,
+Estudante_072,Superior,M,,Ian Turbinado,999.0,OLIP,2023.0,
+Estudante_084,Superior,M,,Ian Turbinado,999.0,OLIP,2023.0,
+Estudante_086,Técnico,M,,Coffee Overflow,2.0,OLIP,2023.0,
+Estudante_092,Superior,M,,Advogado Paloma,999.0,OLIP,2023.0,
+Estudante_100,Superior,M,,Advogado Paloma,999.0,OLIP,2023.0,
+Estudante_102,Superior,M,,C + ou -,999.0,OLIP,2023.0,
+Estudante_103,Superior,M,,Leop,999.0,OLIP,2023.0,
+Estudante_115,Superior,M,,C + ou -,999.0,OLIP,2023.0,
+Estudante_125,Superior,M,,Leop,999.0,OLIP,2023.0,
+Estudante_126,Superior,M,,Leop,999.0,OLIP,2023.0,
+Estudante_133,Superior,F,2.0,Depois de 3 WA pede Música?,999.0,OLIP,2023.0,2.0
+Estudante_146,Superior,F,,Advogado Paloma,999.0,OLIP,2023.0,
+Estudante_148,Técnico,M,,Coffee Overflow,2.0,OLIP,2023.0,
+Estudante_166,Superior,M,,Ian Turbinado,999.0,OLIP,2023.0,
+Estudante_195,Superior,M,,"Murilo, Amigos do",2.0,OLIP,2023.0,
+Estudante_008,Superior,M,2.0,Depois de 3 WA pede Música?,11.0,Regional,2023.0,2.0
+Estudante_018,Superior,M,4.0,Amigos do Gaguinho,1.0,Regional,2023.0,4.0
+Estudante_019,Superior,M,2.0,Depois de 3 WA pede Música?,11.0,Regional,2023.0,2.0
+Estudante_061,Superior,M,8.0,Amigos do Gaguinho,1.0,Regional,2023.0,8.0
+Estudante_066,Superior,M,,C + ou -,10.0,Regional,2023.0,
+Estudante_072,Superior,M,,Ian Turbinado,12.0,Regional,2023.0,
+Estudante_084,Superior,M,,Ian Turbinado,12.0,Regional,2023.0,
+Estudante_092,Superior,M,,Advogado Paloma,8.0,Regional,2023.0,
+Estudante_100,Superior,M,,Advogado Paloma,8.0,Regional,2023.0,
+Estudante_102,Superior,M,,C + ou -,10.0,Regional,2023.0,
+Estudante_103,Superior,M,,Leop,6.0,Regional,2023.0,
+Estudante_115,Superior,M,,C + ou -,10.0,Regional,2023.0,
+Estudante_125,Superior,M,,Leop,6.0,Regional,2023.0,
+Estudante_126,Superior,M,,Leop,6.0,Regional,2023.0,
+Estudante_133,Superior,F,2.0,Depois de 3 WA pede Música?,11.0,Regional,2023.0,2.0
+Estudante_146,Superior,F,,Advogado Paloma,8.0,Regional,2023.0,
+Estudante_166,Superior,M,,Ian Turbinado,12.0,Regional,2023.0,
+Estudante_195,Superior,M,8.0,Amigos do Gaguinho,1.0,Regional,2023.0,8.0
+Estudante_011,Superior,M,,,95.0,Algar,2023.0,
+Estudante_018,Superior,M,,,23.0,Algar,2023.0,
+Estudante_019,Superior,M,,,46.0,Algar,2023.0,
+Estudante_023,Superior,M,,,75.0,Algar,2023.0,
+Estudante_030,Superior,F,,,86.0,Algar,2023.0,
+Estudante_039,Superior,M,,,93.0,Algar,2023.0,
+Estudante_057,Superior,M,,,101.0,Algar,2023.0,
+Estudante_061,Superior,M,,,22.0,Algar,2023.0,
+Estudante_063,Técnico,F,,,108.0,Algar,2023.0,
+Estudante_072,Superior,M,,,110.0,Algar,2023.0,
+Estudante_075,Superior,M,,,106.0,Algar,2023.0,
+Estudante_080,Superior,M,,,90.0,Algar,2023.0,
+Estudante_084,Superior,M,,,59.0,Algar,2023.0,
+Estudante_092,Superior,M,,,50.0,Algar,2023.0,
+Estudante_095,Superior,M,,,52.0,Algar,2023.0,
+Estudante_102,Superior,M,,,32.0,Algar,2023.0,
+Estudante_110,Superior,M,,,112.0,Algar,2023.0,
+Estudante_115,Superior,M,,,92.0,Algar,2023.0,
+Estudante_120,Superior,F,,,70.0,Algar,2023.0,
+Estudante_127,Superior,M,,,56.0,Algar,2023.0,
+Estudante_146,Superior,F,,,77.0,Algar,2023.0,
+Estudante_148,Superior,M,,,41.0,Algar,2023.0,
+Estudante_149,Superior,M,,,83.0,Algar,2023.0,
+Estudante_166,Superior,M,,,54.0,Algar,2023.0,
+Estudante_195,Superior,M,,,5.0,Algar,2023.0,
+Estudante_018,Superior,M,,Amigos do Gaguinho,35.0,Nacional,2023.0,
+Estudante_061,Superior,M,,Amigos do Gaguinho,35.0,Nacional,2023.0,
+Estudante_195,Superior,M,,Amigos do Gaguinho,35.0,Nacional,2023.0,
+Estudante_019,Superior,M,,Amigos do Dog Carmelo de Monte Caramelo,13.0,Mineira,2024.0,
+Estudante_030,Técnico,F,,Programadoras Superpoderosas,51.0,Mineira,2024.0,
+Estudante_047,Superior,F,,Programadoras Superpoderosas,51.0,Mineira,2024.0,
+Estudante_051,Superior,M,,_'  DROP TABLE teams  --:,30.0,Mineira,2024.0,
+Estudante_095,Superior,M,,Amigos do Dog Carmelo de Monte Caramelo,13.0,Mineira,2024.0,
+Estudante_132,Técnico,F,,Programadoras Superpoderosas,51.0,Mineira,2024.0,
+Estudante_195,Superior,M,,Amigos do Dog Carmelo de Monte Caramelo,13.0,Mineira,2024.0,
+Estudante_008,Superior,M,4.0,3 WA em Muzambinho,999.0,OLIP,2024.0,4.0
+Estudante_018,Superior,M,,Amigos do Mortandela,999.0,OLIP,2024.0,
+Estudante_019,Superior,M,4.0,3 WA em Muzambinho,999.0,OLIP,2024.0,4.0
+Estudante_023,Superior,M,,Algoholics,999.0,OLIP,2024.0,
+Estudante_066,Superior,M,,Algoholics,999.0,OLIP,2024.0,
+Estudante_075,Superior,M,4.0,Veneninho,999.0,OLIP,2024.0,4.0
+Estudante_095,Superior,M,4.0,Veneninho,999.0,OLIP,2024.0,4.0
+Estudante_102,Superior,M,,Algoholics,999.0,OLIP,2024.0,
+Estudante_133,Superior,F,4.0,3 WA em Muzambinho,999.0,OLIP,2024.0,4.0
+Estudante_148,Superior,M,,Amigos do Mortandela,999.0,OLIP,2024.0,
+Estudante_194,Superior,F,4.0,Veneninho,999.0,OLIP,2024.0,4.0
+Estudante_195,Superior,M,,Amigos do Mortandela,999.0,OLIP,2024.0,
+Estudante_008,Superior,M,4.0,3 WA em Muzambinho,4.0,Regional,2024.0,4.0
+Estudante_018,Superior,M,,Amigos do Mortandela,1.0,Regional,2024.0,
+Estudante_019,Superior,M,4.0,3 WA em Muzambinho,4.0,Regional,2024.0,4.0
+Estudante_023,Superior,M,,Algoholics,7.0,Regional,2024.0,
+Estudante_066,Superior,M,,Algoholics,7.0,Regional,2024.0,
+Estudante_075,Superior,M,4.0,Veneninho,3.0,Regional,2024.0,4.0
+Estudante_095,Superior,M,4.0,Veneninho,3.0,Regional,2024.0,4.0
+Estudante_102,Superior,M,,Algoholics,7.0,Regional,2024.0,
+Estudante_133,Superior,F,4.0,3 WA em Muzambinho,4.0,Regional,2024.0,4.0
+Estudante_148,Superior,M,,Amigos do Mortandela,1.0,Regional,2024.0,
+Estudante_194,Superior,F,4.0,Veneninho,3.0,Regional,2024.0,4.0
+Estudante_195,Superior,M,,Amigos do Mortandela,1.0,Regional,2024.0,
+Estudante_018,Superior,M,,Amigos do Mortandela,32.0,Nacional,2024.0,
+Estudante_148,Superior,M,,Amigos do Mortandela,32.0,Nacional,2024.0,
+Estudante_195,Superior,M,,Amigos do Mortandela,32.0,Nacional,2024.0,
+Estudante_004,Superior,M,1.0,f(ubá),42.0,Mineira,2025.0,1.0
+Estudante_011,Superior,M,1.0,f(ubá),42.0,Mineira,2025.0,1.0
+Estudante_014,Técnico,M,3.0,CompilA,46.0,Mineira,2025.0,3.0
+Estudante_019,Superior,M,5.0,Ubá Ubá Ubá Ê,11.0,Mineira,2025.0,5.0
+Estudante_036,Superior,F,5.0,404 Boys Not Found,41.0,Mineira,2025.0,5.0
+Estudante_062,Técnico,F,3.0,CompilA,46.0,Mineira,2025.0,3.0
+Estudante_075,Superior,M,5.0,Ubá Ubá Ubá Ê,11.0,Mineira,2025.0,5.0
+Estudante_095,Superior,M,5.0,Ubá Ubá Ubá Ê,11.0,Mineira,2025.0,5.0
+Estudante_155,Superior,M,1.0,f(ubá),42.0,Mineira,2025.0,1.0
+Estudante_167,Técnico,M,3.0,CompilA,46.0,Mineira,2025.0,3.0
+Estudante_170,Superior,F,5.0,404 Boys Not Found,41.0,Mineira,2025.0,5.0
+Estudante_194,Superior,F,5.0,404 Boys Not Found,41.0,Mineira,2025.0,5.0
+Estudante_004,Superior,M,2.0,Bhrallysson Thaylor,999.0,OLIP,2025.0,2.0
+Estudante_011,Superior,M,2.0,Bhrallysson Thaylor,999.0,OLIP,2025.0,2.0
+Estudante_014,Técnico,M,,los pitufos,3.0,OLIP,2025.0,
+Estudante_019,Superior,M,,"Sem WA irmão, sort",2.0,OLIP,2025.0,
+Estudante_027,Superior,M,,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",999.0,OLIP,2025.0,
+Estudante_051,Superior,M,,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",999.0,OLIP,2025.0,
+Estudante_061,Superior,M,,Amigos do John,1.0,OLIP,2025.0,
+Estudante_073,Técnico,M,,los pitufos,3.0,OLIP,2025.0,
+Estudante_075,Superior,M,,Veneninho,3.0,OLIP,2025.0,
+Estudante_095,Superior,M,,Veneninho,3.0,OLIP,2025.0,
+Estudante_097,Técnico,M,,Inimigos do Lázaro,1.0,OLIP,2025.0,
+Estudante_118,Técnico,M,,Inimigos do Lázaro,1.0,OLIP,2025.0,
+Estudante_137,Superior,M,,"Sem WA irmão, sort",2.0,OLIP,2025.0,
+Estudante_151,Superior,M,,"Sem WA irmão, sort",2.0,OLIP,2025.0,
+Estudante_155,Superior,M,2.0,Bhrallysson Thaylor,999.0,OLIP,2025.0,2.0
+Estudante_167,Técnico,M,,Inimigos do Lázaro,1.0,OLIP,2025.0,
+Estudante_185,Superior,M,6.0,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",999.0,OLIP,2025.0,6.0
+Estudante_194,Superior,F,,Veneninho,3.0,OLIP,2025.0,
+Estudante_195,Superior,M,,Amigos do John,1.0,OLIP,2025.0,
+Estudante_002,Técnico,F,3.0,Binarretes,,Minas de Minas,2025.0,3.0
+Estudante_003,Superior,F,6.0,ByteGirl,,Minas de Minas,2025.0,6.0
+Estudante_026,Técnico,F,3.0,Binarretes,,Minas de Minas,2025.0,3.0
+Estudante_029,Superior,F,2.0,GAS Code,,Minas de Minas,2025.0,2.0
+Estudante_062,Técnico,F,3.0,Binarretes,,Minas de Minas,2025.0,3.0
+Estudante_078,Superior,F,2.0,GAS Code,,Minas de Minas,2025.0,2.0
+Estudante_116,Técnico,F,1.0,Duo,,Minas de Minas,2025.0,1.0
+Estudante_131,Técnico,F,3.0,404 Girls,,Minas de Minas,2025.0,3.0
+Estudante_153,Técnico,F,3.0,404 Girls,,Minas de Minas,2025.0,3.0
+Estudante_170,Superior,F,4.0,ByteGirl,,Minas de Minas,2025.0,4.0
+Estudante_178,Superior,F,2.0,GAS Code,,Minas de Minas,2025.0,2.0
+Estudante_004,Superior,M,2.0,Bhrallysson Thaylor,11.0,Regional,2025.0,2.0
+Estudante_011,Superior,M,2.0,Bhrallysson Thaylor,11.0,Regional,2025.0,2.0
+Estudante_019,Superior,M,6.0,"Sem WA irmão, sort",4.0,Regional,2025.0,6.0
+Estudante_027,Superior,M,,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",10.0,Regional,2025.0,
+Estudante_051,Superior,M,,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",10.0,Regional,2025.0,
+Estudante_075,Superior,M,6.0,Veneninho,5.0,Regional,2025.0,6.0
+Estudante_095,Superior,M,6.0,Veneninho,5.0,Regional,2025.0,6.0
+Estudante_137,Superior,M,6.0,"Sem WA irmão, sort",4.0,Regional,2025.0,6.0
+Estudante_151,Superior,M,6.0,"Sem WA irmão, sort",4.0,Regional,2025.0,6.0
+Estudante_155,Superior,M,2.0,Bhrallysson Thaylor,11.0,Regional,2025.0,2.0
+Estudante_185,Superior,M,6.0,"string[] coffebreak = [ ""mortandela"", ""café"", ""pão de queijo"", ""bolo"", ""mortandela"", ""suco"", ""biscoitos"", ""frutas"", ""água"", ""mortandela"" ];",10.0,Regional,2025.0,6.0
+Estudante_194,Superior,F,6.0,Veneninho,5.0,Regional,2025.0,6.0
+Estudante_019,Superior,M,7.0,No Meio do K-Means tinha uma PD,13.0,Mineira,2026.0,7.0
+Estudante_041,Superior,M,1.0,ThiCaRicaTIC@,28.0,Mineira,2026.0,1.0
+Estudante_075,Superior,M,7.0,No Meio do K-Means tinha uma PD,13.0,Mineira,2026.0,7.0
+Estudante_095,Superior,M,7.0,No Meio do K-Means tinha uma PD,13.0,Mineira,2026.0,7.0
+Estudante_119,Superior,F,7.0,"Vai, LaTaYa!",52.0,Mineira,2026.0,7.0
+Estudante_181,Superior,M,1.0,ThiCaRicaTIC@,28.0,Mineira,2026.0,1.0
+Estudante_194,Superior,F,1.0,"Vai, LaTaYa!",52.0,Mineira,2026.0,1.0
+Estudante_197,Superior,M,1.0,ThiCaRicaTIC@,28.0,Mineira,2026.0,1.0
+Estudante_198,Superior,F,7.0,"Vai, LaTaYa!",52.0,Mineira,2026.0,7.0
+Estudante_008,Superior,M,8.0,Anjos Exterminadores de Demônios,999.0,OLIP,2026.0,8.0
+Estudante_011,Superior,M,4.0,Anjos Exterminadores de Demônios,999.0,OLIP,2026.0,4.0
+Estudante_019,Superior,M,7.0,Na n-ésima vez vai,1.0,OLIP,2026.0,7.0
+Estudante_027,Superior,M,6.0,"Se ninguém reportou, é feature!",999.0,OLIP,2026.0,6.0
+Estudante_041,Superior,M,2.0,Thiago confirmou presença!,999.0,OLIP,2026.0,2.0
+Estudante_051,Superior,M,,Super Code Bros,999.0,OLIP,2026.0,
+Estudante_068,Técnico,M,,Inimigos do Benefício,3.0,OLIP,2026.0,
+Estudante_075,Superior,M,7.0,Veneninho,2.0,OLIP,2026.0,7.0
+Estudante_095,Superior,M,7.0,Veneninho,2.0,OLIP,2026.0,7.0
+Estudante_137,Superior,M,7.0,Na n-ésima vez vai,1.0,OLIP,2026.0,7.0
+Estudante_151,Superior,M,7.0,Na n-ésima vez vai,1.0,OLIP,2026.0,7.0
+Estudante_155,Superior,M,4.0,Anjos Exterminadores de Demônios,999.0,OLIP,2026.0,4.0
+Estudante_168,Técnico,M,,Inimigos do Benefício,3.0,OLIP,2026.0,
+Estudante_170,Superior,F,6.0,"Se ninguém reportou, é feature!",999.0,OLIP,2026.0,6.0
+Estudante_181,Superior,M,2.0,Thiago confirmou presença!,999.0,OLIP,2026.0,2.0
+Estudante_194,Superior,F,7.0,Veneninho,2.0,OLIP,2026.0,7.0
+Estudante_196,Técnico,M,,Inimigos do Benefício,3.0,OLIP,2026.0,
+Estudante_197,Superior,M,2.0,Thiago confirmou presença!,999.0,OLIP,2026.0,2.0
+Estudante_199,Superior,M,,Super Code Bros,999.0,OLIP,2026.0,
+Estudante_200,Superior,M,,Super Code Bros,999.0,OLIP,2026.0,
+Estudante_201,Superior,M,,Kernel Burrowers,999.0,OLIP,2026.0,
+Estudante_202,Superior,M,,Kernel Burrowers,999.0,OLIP,2026.0,
+Estudante_203,Superior,M,,Kernel Burrowers,999.0,OLIP,2026.0,
+Estudante_204,Superior,M,6.0,"Se ninguém reportou, é feature!",999.0,OLIP,2026.0,6.0
+Estudante_008,Superior,M,8.0,Anjos Exterminadores de Demônios,10.0,Regional,2026.0,8.0
+Estudante_011,Superior,M,4.0,Anjos Exterminadores de Demônios,10.0,Regional,2026.0,4.0
+Estudante_019,Superior,M,8.0,Na n-ésima vez vai,12.0,Regional,2026.0,8.0
+Estudante_027,Superior,M,6.0,"Se ninguém reportou, é feature!",14.0,Regional,2026.0,6.0
+Estudante_041,Superior,M,2.0,Thiago confirmou presença!,3.0,Regional,2026.0,2.0
+Estudante_051,Superior,M,,Super Code Bros,6.0,Regional,2026.0,
+Estudante_075,Superior,M,8.0,Veneninho,5.0,Regional,2026.0,8.0
+Estudante_095,Superior,M,8.0,Veneninho,5.0,Regional,2026.0,8.0
+Estudante_137,Superior,M,8.0,Na n-ésima vez vai,12.0,Regional,2026.0,8.0
+Estudante_151,Superior,M,8.0,Na n-ésima vez vai,12.0,Regional,2026.0,8.0
+Estudante_155,Superior,M,4.0,Anjos Exterminadores de Demônios,10.0,Regional,2026.0,4.0
+Estudante_170,Superior,F,6.0,"Se ninguém reportou, é feature!",14.0,Regional,2026.0,6.0
+Estudante_181,Superior,M,2.0,Thiago confirmou presença!,3.0,Regional,2026.0,2.0
+Estudante_194,Superior,F,8.0,Veneninho,5.0,Regional,2026.0,8.0
+Estudante_197,Superior,M,2.0,Thiago confirmou presença!,3.0,Regional,2026.0,2.0
+Estudante_199,Superior,M,,Super Code Bros,6.0,Regional,2026.0,
+Estudante_200,Superior,M,,Super Code Bros,6.0,Regional,2026.0,
+Estudante_201,Superior,M,,Kernel Burrowers,13.0,Regional,2026.0,
+Estudante_202,Superior,M,,Kernel Burrowers,13.0,Regional,2026.0,
+Estudante_203,Superior,M,,Kernel Burrowers,13.0,Regional,2026.0,
+Estudante_204,Superior,M,6.0,"Se ninguém reportou, é feature!",14.0,Regional,2026.0,6.0
+Estudante_011,Superior,M,,,77.0,Algar,2026.0,
+Estudante_011,Superior,M,3.0,,77.0,Algar,2026.0,3.0
+Estudante_019,Superior,M,,,32.0,Algar,2026.0,
+Estudante_019,Superior,M,7.0,,32.0,Algar,2026.0,7.0
+Estudante_023,Superior,M,,,60.0,Algar,2026.0,
+Estudante_023,Superior,M,,,60.0,Algar,2026.0,
+Estudante_027,Superior,M,,,66.0,Algar,2026.0,
+Estudante_027,Superior,M,,,66.0,Algar,2026.0,
+Estudante_041,Superior,M,,,46.0,Algar,2026.0,
+Estudante_041,Superior,M,,,46.0,Algar,2026.0,
+Estudante_042,Superior,M,,,78.0,Algar,2026.0,
+Estudante_042,Superior,M,7.0,,78.0,Algar,2026.0,7.0
+Estudante_068,Superior,M,,,72.0,Algar,2026.0,
+Estudante_068,Superior,M,,,72.0,Algar,2026.0,
+Estudante_075,Superior,M,,,41.0,Algar,2026.0,
+Estudante_075,Superior,M,7.0,,41.0,Algar,2026.0,7.0
+Estudante_095,Superior,M,,,27.0,Algar,2026.0,
+Estudante_095,Superior,M,7.0,,27.0,Algar,2026.0,7.0
+Estudante_119,Superior,F,,,73.0,Algar,2026.0,
+Estudante_119,Superior,F,7.0,,73.0,Algar,2026.0,7.0
+Estudante_168,Superior,M,,,49.0,Algar,2026.0,
+Estudante_168,Superior,M,,,49.0,Algar,2026.0,
+Estudante_181,Superior,M,,,67.0,Algar,2026.0,
+Estudante_181,Superior,M,1.0,,67.0,Algar,2026.0,1.0

@@ -1,5 +1,8 @@
+import numpy as np
 import pandas as pd
-from sklearn.model_selection import StratifiedKFold, cross_validate, cross_val_predict
+from sklearn.model_selection import (
+    StratifiedKFold, RepeatedStratifiedKFold, cross_validate, cross_val_predict
+)
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from xgboost import XGBClassifier
 from configuracoes import N_FOLDS, SEED, XGBOOST_DISPONIVEL
@@ -51,8 +54,10 @@ def criar_modelos():
     return modelos
 
 
-def treinar_modelos(X, y, modelos):
-    cv = StratifiedKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
+def treinar_modelos(X, y, modelos, n_repeats=10):
+    cv = RepeatedStratifiedKFold(
+        n_splits=N_FOLDS, n_repeats=n_repeats, random_state=SEED
+    )
     METRICAS_CV = ['accuracy', 'precision', 'recall', 'f1']
 
     resultados = {}
@@ -78,21 +83,31 @@ def treinar_modelos(X, y, modelos):
             'F1 std':        scores['test_f1'].std(),
         }
 
-        print(f"\n  ── {nome} ──────────────────────────────")
-        print(f"     Acurácia    : {resultados[nome]['Acurácia']:.4f} "
+        print(f"\n  ── {nome} ({N_FOLDS}-Fold x {n_repeats} repetições) ──")
+        print(f"     Acurácia     : {resultados[nome]['Acurácia']:.4f} "
               f"(±{resultados[nome]['Acurácia std']:.4f})")
-        print(f"     Precisão    : {resultados[nome]['Precisão']:.4f}")
+        print(f"     Precisão     : {resultados[nome]['Precisão']:.4f}")
         print(f"     Sensibilidade: {resultados[nome]['Sensibilidade']:.4f}")
-        print(f"     F1-Score    : {resultados[nome]['F1-Score']:.4f} "
+        print(f"     F1-Score     : {resultados[nome]['F1-Score']:.4f} "
               f"(±{resultados[nome]['F1 std']:.4f})")
 
-    # Identificar o melhor modelo pelo F1
+    # Identificar o melhor modelo pelo F1 médio das 10 repetições
     melhor_nome = max(resultados, key=lambda k: resultados[k]['F1-Score'])
     melhor_pipe = pipelines[melhor_nome]
 
-    # Predições e probabilidades fora da amostra (Validação Cruzada)
-    y_pred_cv = cross_val_predict(melhor_pipe, X, y, cv=cv)
-    y_prob_cv = cross_val_predict(melhor_pipe, X, y, cv=cv, method='predict_proba')[:, 1]
+    # Probabilidades médias fora da amostra nas 10 repetições (para ROC e Matriz de Confusão)
+    probs_rodadas = []
+    for i in range(n_repeats):
+        cv_rodada = StratifiedKFold(
+            n_splits=N_FOLDS, shuffle=True, random_state=SEED + i
+        )
+        prob_i = cross_val_predict(
+            melhor_pipe, X, y, cv=cv_rodada, method='predict_proba'
+        )[:, 1]
+        probs_rodadas.append(prob_i)
+
+    y_prob_cv = np.mean(probs_rodadas, axis=0)
+    y_pred_cv = (y_prob_cv >= 0.5).astype(int)
 
     # Treina o pipeline vencedor na base completa (para o simulador e feature_importances_)
     melhor_pipe.fit(X, y)

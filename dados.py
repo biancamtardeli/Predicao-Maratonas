@@ -64,8 +64,33 @@ def carregar_dados():
     inferidos.to_csv('conferencia_olip.csv', index=False, encoding='utf-8')
     # =======================================
 
-    # Ordenação cronológica
-    df = df.sort_values(['Ano', 'Olimpíada', 'Nome']).reset_index(drop=True)
+    # Mapeamento da ordem cronológica real das competições no ano
+    ORDEM_CALENDARIO = {
+        'Mineira': 1,
+        'OLIP': 2,
+        'Escola de Inverno': 3,
+        'Minas de Minas': 4,
+        'Regional': 5,
+        'Algar': 6,
+        'InterIF': 7,
+        'OBI': 8,
+        'Nacional': 9,
+    }
+
+    df = df[df['Olimpíada'].isin(ORDEM_CALENDARIO.keys())].copy()
+
+    df['ordem_calendario'] = df['Olimpíada'].map(ORDEM_CALENDARIO)
+
+    sem_ordem = df.loc[df['ordem_calendario'].isna(), 'Olimpíada'].unique()
+    if len(sem_ordem) > 0:
+        print(f"[!] Atenção — competições fora do ORDEM_CALENDARIO: {sem_ordem}")
+
+    df['ordem_calendario'] = df['ordem_calendario'].fillna(99)
+
+    # Ordenação cronológica respeitando o calendário real
+    df = (df.sort_values(['Ano', 'ordem_calendario', 'Nome'])
+            .drop(columns=['ordem_calendario'])
+            .reset_index(drop=True))
     df.to_csv('dados_processados.csv', index=False, encoding='utf-8')
 
     return df
